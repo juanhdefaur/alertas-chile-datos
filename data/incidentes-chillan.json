@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": "viper-auto-2128065191375949881",
+    "tipo": "incidente",
+    "titulo": "fuego en árbol o pastizal — Avenida Mariscal Ruiz De Gamboa / Lazareto, Chillán",
+    "nivelAlerta": "amarilla",
+    "estado": "en_atencion",
+    "latitude": -36.6091689,
+    "longitude": -72.12406525,
+    "fecha": "2026-12-02T09:54:13.000Z",
+    "curadoManualmente": false,
+    "fuente": "Bomberos de Chillán",
+    "tweetUrl": "https://x.com/bomberoschillan/status/2128065191375949881"
+  }
+]
