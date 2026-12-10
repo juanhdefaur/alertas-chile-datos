@@ -1,1 +1,28 @@
-[]
+[
+  {
+    "id": "viper-auto-2130974316414038100",
+    "tipo": "incidente",
+    "titulo": "fuego en árbol o pastizal — Avenida Doctor Jose Maria Sepulveda Bustos / Atacama, Chillán",
+    "nivelAlerta": "amarilla",
+    "estado": "en_atencion",
+    "latitude": -36.60515685,
+    "longitude": -72.12337945,
+    "fecha": "2026-12-10T10:34:03.000Z",
+    "curadoManualmente": false,
+    "fuente": "Bomberos de Chillán",
+    "tweetUrl": "https://x.com/bomberoschillan/status/2130974316414038100"
+  },
+  {
+    "id": "viper-auto-2130835404320379346",
+    "tipo": "incidente",
+    "titulo": "fuego en árbol o pastizal — Cerro Aracar / Senderos De Chile, Chillán",
+    "nivelAlerta": "amarilla",
+    "estado": "en_atencion",
+    "latitude": -36.6182484,
+    "longitude": -72.07337705,
+    "fecha": "2026-12-10T01:22:04.000Z",
+    "curadoManualmente": false,
+    "fuente": "Bomberos de Chillán",
+    "tweetUrl": "https://x.com/bomberoschillan/status/2130835404320379346"
+  }
+]
