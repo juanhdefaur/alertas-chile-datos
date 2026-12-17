@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": "viper-auto-2133542818442355047",
+    "tipo": "incidente",
+    "titulo": "emergencia simulada (Simulacro) — Martinez De Rosas / Ruta N-66, Ránquil",
+    "nivelAlerta": "amarilla",
+    "estado": "en_atencion",
+    "latitude": -36.65789115,
+    "longitude": -72.4600454,
+    "fecha": "2026-12-17T12:40:21.000Z",
+    "curadoManualmente": false,
+    "fuente": "Bomberos de Ránquil",
+    "tweetUrl": "https://x.com/bomberoschillan/status/2133542818442355047"
+  }
+]
