@@ -1,15 +1,67 @@
 [
   {
-    "id": "viper-auto-2133542818442355047",
+    "id": "viper-auto-2133703607996297251",
     "tipo": "incidente",
-    "titulo": "emergencia simulada (Simulacro) — Martinez De Rosas / Ruta N-66, Ránquil",
+    "titulo": "Incendio de árbol o vegetación — Lazareto / Avenida Mariscal Ruiz De Gamboa, Chillán",
     "nivelAlerta": "amarilla",
     "estado": "en_atencion",
-    "latitude": -36.65789115,
-    "longitude": -72.4600454,
-    "fecha": "2026-12-17T12:40:21.000Z",
+    "latitude": -36.6091689,
+    "longitude": -72.12406525,
+    "fecha": "2026-12-17T23:19:17.000Z",
     "curadoManualmente": false,
-    "fuente": "Bomberos de Ránquil",
-    "tweetUrl": "https://x.com/bomberoschillan/status/2133542818442355047"
+    "fuente": "Bomberos de Chillán",
+    "tweetUrl": "https://x.com/bomberoschillan/status/2133703607996297251"
+  },
+  {
+    "id": "viper-auto-2133673162961236101",
+    "tipo": "incidente",
+    "titulo": "prestar apoyo en un incidente que no es una emergencia — Claudio Arrau / Bulnes, Chillán",
+    "nivelAlerta": "amarilla",
+    "estado": "en_atencion",
+    "latitude": -36.604427,
+    "longitude": -72.10843220000001,
+    "fecha": "2026-12-17T21:18:18.000Z",
+    "curadoManualmente": false,
+    "fuente": "Bomberos de Chillán",
+    "tweetUrl": "https://x.com/bomberoschillan/status/2133673162961236101"
+  },
+  {
+    "id": "viper-auto-2133672710341324984",
+    "tipo": "incidente",
+    "titulo": "prestar apoyo en un incidente que no es una emergencia — Claudio Arrau / Bulnes, Chillán",
+    "nivelAlerta": "amarilla",
+    "estado": "en_atencion",
+    "latitude": -36.604427,
+    "longitude": -72.10843220000001,
+    "fecha": "2026-12-17T21:16:30.000Z",
+    "curadoManualmente": false,
+    "fuente": "Bomberos de Chillán",
+    "tweetUrl": "https://x.com/bomberoschillan/status/2133672710341324984"
+  },
+  {
+    "id": "viper-auto-2133623474484658198",
+    "tipo": "incidente",
+    "titulo": "emergencia simulada (Simulacro) — Arauco / Bulnes, Chillán",
+    "nivelAlerta": "amarilla",
+    "estado": "en_atencion",
+    "latitude": -36.6058644,
+    "longitude": -72.10262180000001,
+    "fecha": "2026-12-17T18:00:51.000Z",
+    "curadoManualmente": false,
+    "fuente": "Bomberos de Chillán",
+    "tweetUrl": "https://x.com/bomberoschillan/status/2133623474484658198"
+  },
+  {
+    "id": "viper-auto-2133620409090101616",
+    "tipo": "incidente",
+    "titulo": "Incendio de árbol o vegetación — Ricardo Garrido Arce / Las Toscas, Coronel",
+    "nivelAlerta": "amarilla",
+    "estado": "en_atencion",
+    "latitude": -36.994506650000005,
+    "longitude": -73.1524756,
+    "fecha": "2026-12-17T17:48:40.000Z",
+    "curadoManualmente": false,
+    "fuente": "Bomberos de Coronel",
+    "tweetUrl": "https://x.com/centralcor132/status/2133620409090101616"
   }
 ]
