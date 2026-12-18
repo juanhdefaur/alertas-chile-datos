@@ -37,31 +37,5 @@
     "curadoManualmente": false,
     "fuente": "Bomberos de Chillán",
     "tweetUrl": "https://x.com/bomberoschillan/status/2133672710341324984"
-  },
-  {
-    "id": "viper-auto-2133623474484658198",
-    "tipo": "incidente",
-    "titulo": "emergencia simulada (Simulacro) — Arauco / Bulnes, Chillán",
-    "nivelAlerta": "amarilla",
-    "estado": "en_atencion",
-    "latitude": -36.6058644,
-    "longitude": -72.10262180000001,
-    "fecha": "2026-12-17T18:00:51.000Z",
-    "curadoManualmente": false,
-    "fuente": "Bomberos de Chillán",
-    "tweetUrl": "https://x.com/bomberoschillan/status/2133623474484658198"
-  },
-  {
-    "id": "viper-auto-2133620409090101616",
-    "tipo": "incidente",
-    "titulo": "Incendio de árbol o vegetación — Ricardo Garrido Arce / Las Toscas, Coronel",
-    "nivelAlerta": "amarilla",
-    "estado": "en_atencion",
-    "latitude": -36.994506650000005,
-    "longitude": -73.1524756,
-    "fecha": "2026-12-17T17:48:40.000Z",
-    "curadoManualmente": false,
-    "fuente": "Bomberos de Coronel",
-    "tweetUrl": "https://x.com/centralcor132/status/2133620409090101616"
   }
 ]
