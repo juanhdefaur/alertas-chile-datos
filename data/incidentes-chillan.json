@@ -39,19 +39,6 @@
     "tweetUrl": "https://x.com/bomberoschillan/status/2133938875642831344"
   },
   {
-    "id": "viper-auto-2133902461228179907",
-    "tipo": "incidente",
-    "titulo": "emergencia por rescate de persona (s) — Lazareto / Avenida Mariscal Ruiz De Gamboa, Chillán",
-    "nivelAlerta": "amarilla",
-    "estado": "en_atencion",
-    "latitude": -36.609906800000005,
-    "longitude": -72.1246124,
-    "fecha": "2026-12-18T12:29:27.000Z",
-    "curadoManualmente": false,
-    "fuente": "Bomberos de Chillán",
-    "tweetUrl": "https://x.com/bomberoschillan/status/2133902461228179907"
-  },
-  {
     "id": "viper-auto-2133958821022228590",
     "tipo": "incidente",
     "titulo": "inflamación de ducto de chimenea — Federico Schwager / Golfo De Arauco, Coronel",
@@ -76,5 +63,31 @@
     "curadoManualmente": false,
     "fuente": "Bomberos de Coronel",
     "tweetUrl": "https://x.com/centralcor132/status/2133933748454330518"
+  },
+  {
+    "id": "viper-auto-2134068676894642190",
+    "tipo": "incidente",
+    "titulo": "Otros servicios (no es una emergencia) — Vega De Saldias / Sargento Aldea, Chillán",
+    "nivelAlerta": "amarilla",
+    "estado": "en_atencion",
+    "latitude": -36.601700550000004,
+    "longitude": -72.1046289,
+    "fecha": "2026-12-18T23:29:56.000Z",
+    "curadoManualmente": false,
+    "fuente": "Bomberos de Chillán",
+    "tweetUrl": "https://x.com/bomberoschillan/status/2134068676894642190"
+  },
+  {
+    "id": "viper-auto-2134076999257747812",
+    "tipo": "incidente",
+    "titulo": "Rescate en accidente de tránsito — Los Robles / Avenida Los Canelos, Coronel",
+    "nivelAlerta": "amarilla",
+    "estado": "en_atencion",
+    "latitude": -36.977883,
+    "longitude": -73.159543,
+    "fecha": "2026-12-19T00:03:00.000Z",
+    "curadoManualmente": false,
+    "fuente": "Bomberos de Coronel",
+    "tweetUrl": "https://x.com/centralcor132/status/2134076999257747812"
   }
 ]
