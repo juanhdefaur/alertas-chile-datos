@@ -1,1 +1,67 @@
-[]
+[
+  {
+    "id": "viper-auto-2134443605800452200",
+    "tipo": "incidente",
+    "titulo": "fuego en árbol o pastizal — Lord Cochrane / Simon Bolivar, Chillán",
+    "nivelAlerta": "amarilla",
+    "estado": "en_atencion",
+    "latitude": -36.6105785,
+    "longitude": -72.14333155,
+    "fecha": "2026-12-20T00:19:46.000Z",
+    "curadoManualmente": false,
+    "fuente": "Bomberos de Chillán",
+    "tweetUrl": "https://x.com/bomberoschillan/status/2134443605800452200"
+  },
+  {
+    "id": "viper-auto-2134421448097730750",
+    "tipo": "incidente",
+    "titulo": "rescate vehicular — San Cristobal / Parque Queulat, Chillán",
+    "nivelAlerta": "amarilla",
+    "estado": "en_atencion",
+    "latitude": -36.59153785,
+    "longitude": -72.11202355,
+    "fecha": "2026-12-19T22:51:43.000Z",
+    "curadoManualmente": false,
+    "fuente": "Bomberos de Chillán",
+    "tweetUrl": "https://x.com/bomberoschillan/status/2134421448097730750"
+  },
+  {
+    "id": "viper-auto-2134391248223903909",
+    "tipo": "incidente",
+    "titulo": "emergencia por Accidente eléctrico — Avenida Doctor Jose Maria Sepulveda Bustos / Arica, Chillán",
+    "nivelAlerta": "amarilla",
+    "estado": "en_atencion",
+    "latitude": -36.603992250000005,
+    "longitude": -72.12079080000001,
+    "fecha": "2026-12-19T20:51:43.000Z",
+    "curadoManualmente": false,
+    "fuente": "Bomberos de Chillán",
+    "tweetUrl": "https://x.com/bomberoschillan/status/2134391248223903909"
+  },
+  {
+    "id": "viper-auto-2134374168862834791",
+    "tipo": "incidente",
+    "titulo": "rescate vehicular — Santa Sara / Cerro Corcovado, Coronel",
+    "nivelAlerta": "amarilla",
+    "estado": "en_atencion",
+    "latitude": -37.02691025,
+    "longitude": -73.1356318,
+    "fecha": "2026-12-19T19:43:51.000Z",
+    "curadoManualmente": false,
+    "fuente": "Bomberos de Coronel",
+    "tweetUrl": "https://x.com/centralcor132/status/2134374168862834791"
+  },
+  {
+    "id": "viper-auto-2134346591691497567",
+    "tipo": "incidente",
+    "titulo": "Rescate en accidente de tránsito — Lota / Manuel Montt, Coronel",
+    "nivelAlerta": "amarilla",
+    "estado": "en_atencion",
+    "latitude": -37.032966,
+    "longitude": -73.1450634,
+    "fecha": "2026-12-19T17:54:16.000Z",
+    "curadoManualmente": false,
+    "fuente": "Bomberos de Coronel",
+    "tweetUrl": "https://x.com/centralcor132/status/2134346591691497567"
+  }
+]
