@@ -1,15 +1,1 @@
-[
-  {
-    "id": "viper-auto-2134579908919607583",
-    "tipo": "incidente",
-    "titulo": "rescate de persona (s) — Iquique / Chacabuco, Chillán",
-    "nivelAlerta": "amarilla",
-    "estado": "en_atencion",
-    "latitude": -36.6018538,
-    "longitude": -72.08866725,
-    "fecha": "2026-12-20T09:21:23.000Z",
-    "curadoManualmente": false,
-    "fuente": "Bomberos de Chillán",
-    "tweetUrl": "https://x.com/bomberoschillan/status/2134579908919607583"
-  }
-]
+[]
