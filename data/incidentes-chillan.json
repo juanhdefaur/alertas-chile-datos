@@ -1,41 +1,28 @@
 [
   {
-    "id": "viper-auto-2135176406409613515",
+    "id": "viper-auto-2135392843082445151",
     "tipo": "incidente",
-    "titulo": "Rescate Animal — Lazaro / Jerusalen, Chillán",
+    "titulo": "rescate de persona (s) — 18 De Septiembre / Constitucion, Chillán",
     "nivelAlerta": "amarilla",
     "estado": "en_atencion",
-    "latitude": -36.637552549999995,
-    "longitude": -72.08879845,
-    "fecha": "2026-12-22T00:51:39.000Z",
+    "latitude": -36.607926,
+    "longitude": -72.1037983,
+    "fecha": "2026-12-22T15:11:42.000Z",
     "curadoManualmente": false,
     "fuente": "Bomberos de Chillán",
-    "tweetUrl": "https://x.com/bomberoschillan/status/2135176406409613515"
+    "tweetUrl": "https://x.com/bomberoschillan/status/2135392843082445151"
   },
   {
-    "id": "viper-auto-2135149770284933355",
+    "id": "viper-auto-2135343016193737066",
     "tipo": "incidente",
-    "titulo": "emergencia por rescate de persona (s) — Avenida Nueva Oriente / Cerro Robles, Chillán",
+    "titulo": "emergencia por rescate de persona (s) — Mariano Latorre / Roque Esteban, Chillán",
     "nivelAlerta": "amarilla",
     "estado": "en_atencion",
-    "latitude": -36.6162042,
-    "longitude": -72.07663070000001,
-    "fecha": "2026-12-21T23:05:49.000Z",
+    "latitude": -36.591627599999995,
+    "longitude": -72.11814874999999,
+    "fecha": "2026-12-22T11:53:42.000Z",
     "curadoManualmente": false,
     "fuente": "Bomberos de Chillán",
-    "tweetUrl": "https://x.com/bomberoschillan/status/2135149770284933355"
-  },
-  {
-    "id": "viper-auto-2135111510766572008",
-    "tipo": "incidente",
-    "titulo": "rescate vehicular — Avenida Vicente Méndez / Avenida Andres Bello, Chillán",
-    "nivelAlerta": "amarilla",
-    "estado": "en_atencion",
-    "latitude": -36.58971185,
-    "longitude": -72.06875415,
-    "fecha": "2026-12-21T20:33:47.000Z",
-    "curadoManualmente": false,
-    "fuente": "Bomberos de Chillán",
-    "tweetUrl": "https://x.com/bomberoschillan/status/2135111510766572008"
+    "tweetUrl": "https://x.com/bomberoschillan/status/2135343016193737066"
   }
 ]
