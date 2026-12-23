@@ -11,18 +11,5 @@
     "curadoManualmente": false,
     "fuente": "Bomberos de Chillán",
     "tweetUrl": "https://x.com/bomberoschillan/status/2135392843082445151"
-  },
-  {
-    "id": "viper-auto-2135343016193737066",
-    "tipo": "incidente",
-    "titulo": "emergencia por rescate de persona (s) — Mariano Latorre / Roque Esteban, Chillán",
-    "nivelAlerta": "amarilla",
-    "estado": "en_atencion",
-    "latitude": -36.591627599999995,
-    "longitude": -72.11814874999999,
-    "fecha": "2026-12-22T11:53:42.000Z",
-    "curadoManualmente": false,
-    "fuente": "Bomberos de Chillán",
-    "tweetUrl": "https://x.com/bomberoschillan/status/2135343016193737066"
   }
 ]
