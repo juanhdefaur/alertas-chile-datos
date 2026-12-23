@@ -1,15 +1,1 @@
-[
-  {
-    "id": "viper-auto-2135392843082445151",
-    "tipo": "incidente",
-    "titulo": "rescate de persona (s) — 18 De Septiembre / Constitucion, Chillán",
-    "nivelAlerta": "amarilla",
-    "estado": "en_atencion",
-    "latitude": -36.607926,
-    "longitude": -72.1037983,
-    "fecha": "2026-12-22T15:11:42.000Z",
-    "curadoManualmente": false,
-    "fuente": "Bomberos de Chillán",
-    "tweetUrl": "https://x.com/bomberoschillan/status/2135392843082445151"
-  }
-]
+[]
