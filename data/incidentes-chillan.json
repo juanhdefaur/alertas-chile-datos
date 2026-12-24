@@ -39,32 +39,6 @@
     "tweetUrl": "https://x.com/bomberoschillan/status/2135751788565328003"
   },
   {
-    "id": "viper-auto-2135700249091903673",
-    "tipo": "incidente",
-    "titulo": "fuego en árbol o pastizal — Avenida Mariscal Ruiz De Gamboa / Lazareto, Chillán",
-    "nivelAlerta": "amarilla",
-    "estado": "en_atencion",
-    "latitude": -36.6091689,
-    "longitude": -72.12406525,
-    "fecha": "2026-12-23T11:33:13.000Z",
-    "curadoManualmente": false,
-    "fuente": "Bomberos de Chillán",
-    "tweetUrl": "https://x.com/bomberoschillan/status/2135700249091903673"
-  },
-  {
-    "id": "viper-auto-2135697002100850760",
-    "tipo": "incidente",
-    "titulo": "fuego en árbol o pastizal — Avenida Mariscal Ruiz De Gamboa / Lazareto, Chillán",
-    "nivelAlerta": "amarilla",
-    "estado": "en_atencion",
-    "latitude": -36.6091689,
-    "longitude": -72.12406525,
-    "fecha": "2026-12-23T11:20:19.000Z",
-    "curadoManualmente": false,
-    "fuente": "Bomberos de Chillán",
-    "tweetUrl": "https://x.com/bomberoschillan/status/2135697002100850760"
-  },
-  {
     "id": "viper-auto-2135756273140347254",
     "tipo": "incidente",
     "titulo": "rescate de persona (s) — Oscar Lizama / Arturo Rodriguez, Coronel",
