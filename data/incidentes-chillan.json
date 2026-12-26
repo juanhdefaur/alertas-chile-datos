@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": "viper-auto-2136848502936240238",
+    "tipo": "incidente",
+    "titulo": "rescate de persona (s) — Los Guayacanes / Los Raulies, Coronel",
+    "nivelAlerta": "amarilla",
+    "estado": "en_atencion",
+    "latitude": -36.984006,
+    "longitude": -73.16022889999999,
+    "fecha": "2026-12-26T15:35:58.000Z",
+    "curadoManualmente": false,
+    "fuente": "Bomberos de Coronel",
+    "tweetUrl": "https://x.com/centralcor132/status/2136848502936240238"
+  }
+]
