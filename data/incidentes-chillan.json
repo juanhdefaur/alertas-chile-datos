@@ -1,1 +1,28 @@
-[]
+[
+  {
+    "id": "viper-auto-2136476640041369978",
+    "tipo": "incidente",
+    "titulo": "inundacion en vivienda — Los Laboreos / Los Harneros, Coronel",
+    "nivelAlerta": "amarilla",
+    "estado": "en_atencion",
+    "latitude": -37.00088565,
+    "longitude": -73.15940355000001,
+    "fecha": "2026-12-25T14:58:19.000Z",
+    "curadoManualmente": false,
+    "fuente": "Bomberos de Coronel",
+    "tweetUrl": "https://x.com/centralcor132/status/2136476640041369978"
+  },
+  {
+    "id": "viper-auto-2136475330860773722",
+    "tipo": "incidente",
+    "titulo": "inundacion en vivienda — Manuel Silva / Capitan Ignacio Carrera Pinto, Coronel",
+    "nivelAlerta": "amarilla",
+    "estado": "en_atencion",
+    "latitude": -37.0063385,
+    "longitude": -73.16445519999999,
+    "fecha": "2026-12-25T14:53:07.000Z",
+    "curadoManualmente": false,
+    "fuente": "Bomberos de Coronel",
+    "tweetUrl": "https://x.com/centralcor132/status/2136475330860773722"
+  }
+]
