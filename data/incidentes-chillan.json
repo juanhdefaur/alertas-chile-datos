@@ -65,55 +65,16 @@
     "tweetUrl": "https://x.com/bomberoschillan/status/2137372079469068685"
   },
   {
-    "id": "viper-auto-2137275514750419061",
+    "id": "viper-auto-2137446298315858013",
     "tipo": "incidente",
-    "titulo": "emergencia por fuego en un vehículo — Avenida Los Puelches / Reloncavi, Chillán",
+    "titulo": "fuego en árbol o pastizal — Mario Vergara / Pasaje 4, Chillán",
     "nivelAlerta": "amarilla",
     "estado": "en_atencion",
-    "latitude": -36.615334000000004,
-    "longitude": -72.0830656,
-    "fecha": "2026-12-27T19:52:46.000Z",
+    "latitude": -36.60044175,
+    "longitude": -72.0795863,
+    "fecha": "2026-12-28T07:11:24.000Z",
     "curadoManualmente": false,
     "fuente": "Bomberos de Chillán",
-    "tweetUrl": "https://x.com/bomberoschillan/status/2137275514750419061"
-  },
-  {
-    "id": "viper-auto-2137252133997015525",
-    "tipo": "incidente",
-    "titulo": "Incendio estructural — Patria Nueva / Huambali, Chillán Viejo",
-    "nivelAlerta": "amarilla",
-    "estado": "en_atencion",
-    "latitude": -36.629926600000005,
-    "longitude": -72.10945925,
-    "fecha": "2026-12-27T18:19:51.000Z",
-    "curadoManualmente": false,
-    "fuente": "Bomberos de Chillán Viejo",
-    "tweetUrl": "https://x.com/bomberoschillan/status/2137252133997015525"
-  },
-  {
-    "id": "viper-auto-2137208352027336939",
-    "tipo": "incidente",
-    "titulo": "Emanación de gas — Pasaje 3 / Avenida Ecuador, Chillán",
-    "nivelAlerta": "amarilla",
-    "estado": "en_atencion",
-    "latitude": -36.60013415,
-    "longitude": -72.09787750000001,
-    "fecha": "2026-12-27T15:25:53.000Z",
-    "curadoManualmente": false,
-    "fuente": "Bomberos de Chillán",
-    "tweetUrl": "https://x.com/bomberoschillan/status/2137208352027336939"
-  },
-  {
-    "id": "viper-auto-2137207094596043256",
-    "tipo": "incidente",
-    "titulo": "emergencia por presunta emanación de gas — Pasaje 3 / Avenida Ecuador, Chillán",
-    "nivelAlerta": "amarilla",
-    "estado": "en_atencion",
-    "latitude": -36.60013415,
-    "longitude": -72.09787750000001,
-    "fecha": "2026-12-27T15:20:53.000Z",
-    "curadoManualmente": false,
-    "fuente": "Bomberos de Chillán",
-    "tweetUrl": "https://x.com/bomberoschillan/status/2137207094596043256"
+    "tweetUrl": "https://x.com/bomberoschillan/status/2137446298315858013"
   }
 ]
